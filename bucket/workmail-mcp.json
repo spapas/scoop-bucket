@@ -1,12 +1,12 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "description": "Local, security-focused bridge between an IMAP or JMAP mailbox and MCP-capable AI clients.",
     "homepage": "https://github.com/spapas/workmail-mcp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spapas/workmail-mcp/releases/download/v0.7.0/workmail-mcp-windows-amd64.exe",
-            "hash": "9e34be64aa2ef1aa70f1d49e4a148325aee0ea59054167f8362d80c380dac20d",
+            "url": "https://github.com/spapas/workmail-mcp/releases/download/v0.8.0/workmail-mcp-windows-amd64.exe",
+            "hash": "1906a6f70537b6c6dee217acc7101560220ba02e384423563134d6571b5c4b3a",
             "bin": [
                 [
                     "workmail-mcp-windows-amd64.exe",
