@@ -1,12 +1,12 @@
 {
-    "version": "3.2.0",
+    "version": "3.2.1",
     "description": "Offline TOTP authenticator for Windows, Linux and macOS.",
     "homepage": "https://github.com/spapas/totpvault",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spapas/totpvault/releases/download/v3.2.0/totpvault-v3.2.0-windows-amd64.zip",
-            "hash": "2060be3ddabe06004989be26082a2894b43f3710503357bdd6953ecbffceb963",
+            "url": "https://github.com/spapas/totpvault/releases/download/v3.2.1/totpvault-v3.2.1-windows-amd64.zip",
+            "hash": "561d4de834e5bba17ebb230384074c0cc01c7eabae46cef8443709c44569828b",
             "bin": "totpvault.exe",
             "shortcuts": [
                 [
