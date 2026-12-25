@@ -1,13 +1,13 @@
 {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "Terminal-based AI coding agent that works with any model.",
     "homepage": "https://crush.charm.land/",
     "license": "FSL-1.1-MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Windows_x86_64.zip",
-            "hash": "89ab212e7f59f2ddd9d1ca29838f3b3f6b58e53a790ef1268de3899ebf66ead7",
-            "extract_dir": "crush_1.2.0_Windows_x86_64",
+            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.1/crush_1.2.1_Windows_x86_64.zip",
+            "hash": "9df6cf3880bb82dc3bdb63588090217e77c6780a4b49882436b42a9fbc1b2ae3",
+            "extract_dir": "crush_1.2.1_Windows_x86_64",
             "bin": "crush.exe"
         }
     },
